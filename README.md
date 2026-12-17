@@ -27,3 +27,9 @@ This recreation of the does NOT have:
 - Right Click/Hold: Toggle sprite
 - Hold G + Left Click: Group blocks
 - Hold G + Right Click: Ungroup blocks
+
+## Contributors
+
+Thanks to everyone who has contributed to this project:
+
+- [@acropup](https://github.com/acropup) — map improvements
